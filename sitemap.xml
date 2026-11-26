@@ -3,7 +3,10 @@
   <url><loc>https://lockrion.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://lockrion.com/hullhaven/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://lockrion.com/onlysex/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lockrion.com/cleanrec/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://lockrion.com/skirmish/skirmish.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://lockrion.com/blockchain/token.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://lockrion.com/blockchain/reserve.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://lockrion.com/onlysex/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://lockrion.com/lockrion-logo.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
