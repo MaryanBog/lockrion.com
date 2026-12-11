@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lockrion — Independent Digital Product Studio</title>
   <meta name="description"
-    content="Lockrion is an independent digital product studio. We build a desktop strategy game, mobile apps, and explore blockchain technology.">
+    content="Lockrion is an independent digital product studio. We build a desktop strategy game, mobile apps, and explore new ideas.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://lockrion.com/">
 
@@ -15,14 +15,14 @@
   <meta property="og:url" content="https://lockrion.com/">
   <meta property="og:title" content="Lockrion — Independent Digital Product Studio">
   <meta property="og:description"
-    content="We build a desktop strategy game, mobile apps, and explore blockchain technology.">
+    content="We build a desktop strategy game, mobile apps, and explore new ideas.">
   <meta property="og:image" content="https://lockrion.com/banner.webp">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lockrion — Independent Digital Product Studio">
   <meta name="twitter:description"
-    content="We build a desktop strategy game, mobile apps, and explore blockchain technology.">
+    content="We build a desktop strategy game, mobile apps, and explore new ideas.">
   <meta name="twitter:image" content="https://lockrion.com/banner.webp">
 
   <meta name="theme-color" content="#050a14">
@@ -33,6 +33,12 @@
   <link rel="manifest" href="icons/site.webmanifest">
 
   <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Оптимизация: Асинхронная загрузка иконок -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+
+  <!-- Оптимизация: Предзагрузка главной картинки для LCP -->
+  <link rel="preload" as="image" href="banner.webp" fetchpriority="high">
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-K4BTZM0NNK"></script>
   <script>
@@ -51,7 +57,6 @@
       <nav class="nav" aria-label="Main navigation">
         <a href="#game">Game</a>
         <a href="#apps">Apps</a>
-        <a href="#blockchain">Blockchain</a>
         <a href="#about">About</a>
         <a href="investors.html">Investors</a>
         <a href="#contact">Contact</a>
@@ -64,7 +69,7 @@
           <img src="icons/logo_L.png" alt="Lockrion Logo">
         </object>
         <p class="sub">
-          We build a desktop strategy game, mobile apps, and explore blockchain technology.
+          We build a desktop strategy game, mobile apps, and explore new ideas.
           Each project follows its own purpose and development path.
         </p>
         <div class="buttons">
@@ -81,7 +86,8 @@
           Kotlin Multiplatform and Compose Multiplatform.
         </p>
         <article class="card">
-          <img src="banner.webp" alt="Hullhaven Banner" class="card-banner">
+          <!-- Оптимизация: lazy loading для картинок ниже первого экрана -->
+          <img src="banner.webp" alt="Hullhaven Banner" class="card-banner" loading="lazy" decoding="async">
           <div class="tag">FLAGSHIP · DESKTOP · VERSION 1.0 IN DEVELOPMENT</div>
           <h3>Hullhaven</h3>
           <p>
@@ -101,7 +107,7 @@
         </p>
         <div class="grid">
           <article class="card">
-            <img src="onlysex_icon.webp" alt="OnlySex Icon" class="app-icon">
+            <img src="onlysex_icon.webp" alt="OnlySex Icon" class="app-icon" loading="lazy" decoding="async">
             <div class="tag">FREE · MOBILE APP · ANDROID</div>
             <h3>OnlySex</h3>
             <p>
@@ -112,7 +118,7 @@
           </article>
 
           <article class="card">
-            <img src="skirmish_icon.webp" alt="Skirmish Icon" class="app-icon">
+            <img src="skirmish_icon.webp" alt="Skirmish Icon" class="app-icon" loading="lazy" decoding="async">
             <div class="tag">PROMO CARD GAME · MOBILE APP · VERSION 1.3</div>
             <h3>Hullhaven: Skirmish</h3>
             <p>
@@ -125,7 +131,7 @@
 
           <!-- НОВАЯ КАРТОЧКА CLEANREC -->
           <article class="card">
-            <img src="cleanrec/icon.webp" alt="CleanRec Icon" class="app-icon">
+            <img src="cleanrec/icon.webp" alt="CleanRec Icon" class="app-icon" loading="lazy" decoding="async">
             <div class="tag">FREE · MOBILE APP · ANDROID</div>
             <h3>CleanRec</h3>
             <p>
@@ -136,38 +142,11 @@
         </div>
       </section>
 
-      <!-- ===== BLOCKCHAIN ===== -->
-      <section class="section" id="blockchain">
-        <h2>Blockchain projects</h2>
-        <p>A separate strand of our work, exploring tokens, reserves, and smart-contract mechanisms on Solana.</p>
-        <div class="grid">
-          <article class="card">
-            <div class="tag">SOLANA · SMART CONTRACTS</div>
-            <h3>Lockrion Token</h3>
-            <p>A project exploring fully funded reward reserves, time-locked participation, and deterministic
-              distribution through smart contracts.</p>
-            <a href="blockchain/token.html" class="btn">Explore project</a>
-          </article>
-
-          <article class="card">
-            <div class="tag">SOLANA · RESERVE PROJECT</div>
-            <h3>Lockrion Reserve</h3>
-            <p>The reserve-focused branch of the Lockrion project, previously presented through the Lockrion Reserve
-              dashboard.</p>
-            <a href="blockchain/reserve.html" class="btn">Explore project</a>
-          </article>
-        </div>
-        <p style="margin-top: 24px; font-size: 14px; color: var(--muted);">
-          These project descriptions do not indicate that a public service or token offering is currently available.
-          Current status and documentation will be provided on each project's dedicated page.
-        </p>
-      </section>
-
       <!-- ===== ABOUT ===== -->
       <section class="section" id="about">
         <h2>About Lockrion</h2>
         <p>Lockrion is an independent digital product studio. Our work spans a desktop strategy game, mobile apps, and
-          blockchain experiments, with each project following its own purpose and development path.</p>
+          other experiments, with each project following its own purpose and development path.</p>
         <p>We turn ideas into working prototypes, test the details, and develop them through practical feedback.</p>
       </section>
 
@@ -179,9 +158,28 @@
       </section>
     </main>
 
-    <footer>
-      <p>© 2026 Lockrion. Independent digital product studio.</p>
-      <a href="mailto:support@lockrion.com">Contact support</a>
+    <footer style="display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 32px 0; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px;">
+      <div style="display: flex; gap: 20px;">
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@Lockrion" target="_blank" rel="noopener" aria-label="YouTube" style="color: #fff; font-size: 22px; text-decoration: none; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@lockrion" target="_blank" rel="noopener" aria-label="TikTok" style="color: #fff; font-size: 22px; text-decoration: none; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/lockrion/" target="_blank" rel="noopener" aria-label="Instagram" style="color: #fff; font-size: 22px; text-decoration: none; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <!-- X (Twitter) - ВСТРОЕННЫЙ SVG -->
+        <a href="https://x.com/Lockrion" target="_blank" rel="noopener" aria-label="X (Twitter)" style="color: #fff; text-decoration: none; display: flex; align-items: center; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </div>
+      <p style="margin: 0; font-size: 14px; color: #888;">© 2026 Lockrion. Independent digital product studio.</p>
     </footer>
 
   </div>

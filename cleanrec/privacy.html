@@ -9,6 +9,8 @@
   <link rel="canonical" href="https://lockrion.com/cleanrec/privacy.html">
   <link rel="icon" type="image/webp" href="icon.webp">
   <link rel="stylesheet" href="../css/style.css">
+  <!-- Оптимизация: Асинхронная загрузка иконок -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
 </head>
 
 <body>
@@ -86,9 +88,32 @@
       </section>
     </main>
 
-    <footer>
-      <p>© 2026 Lockrion. Independent digital product studio.</p>
-      <a href="/cleanrec/">CleanRec</a>
+    <!-- НОВЫЙ ФУТЕР -->
+    <footer style="display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 32px 0; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px;">
+      <div style="display: flex; gap: 20px;">
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@Lockrion" target="_blank" rel="noopener" aria-label="YouTube" style="color: #fff; font-size: 22px; text-decoration: none; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@lockrion" target="_blank" rel="noopener" aria-label="TikTok" style="color: #fff; font-size: 22px; text-decoration: none; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/lockrion/" target="_blank" rel="noopener" aria-label="Instagram" style="color: #fff; font-size: 22px; text-decoration: none; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <!-- X (Twitter) -->
+        <a href="https://x.com/Lockrion" target="_blank" rel="noopener" aria-label="X (Twitter)" style="color: #fff; text-decoration: none; display: flex; align-items: center; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </div>
+      <p style="margin: 0; font-size: 14px; color: #888;">© 2026 Lockrion. Independent digital product studio.</p>
+      <div style="display: flex; gap: 8px; font-size: 14px;">
+        <a href="/cleanrec/" style="color: #888; text-decoration: none;">CleanRec</a>
+      </div>
     </footer>
 
   </div>
