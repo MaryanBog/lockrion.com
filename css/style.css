@@ -373,3 +373,7 @@ footer {
     aspect-ratio: 16 / 9;
   }
 }
+
+@media (min-width: 900px) {
+  .shots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
