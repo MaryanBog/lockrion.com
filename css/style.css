@@ -11,12 +11,12 @@
   --border: rgba(255, 255, 255, 0.10);
 }
 
-* { 
-  box-sizing: border-box; 
+* {
+  box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth; /* Плавная прокрутка к якорям (#features, #gallery) */
+  scroll-behavior: smooth;
 }
 
 body {
@@ -25,10 +25,9 @@ body {
   color: var(--fg);
   font: 16px/1.7 Inter, system-ui, -apple-system, sans-serif;
   overflow-wrap: break-word;
-  -webkit-font-smoothing: antialiased; /* Сглаживание шрифтов на macOS */
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Кастомное выделение текста под стиль сайта */
 ::selection {
   background: rgba(0, 229, 255, 0.2);
   color: var(--cyan);
@@ -37,13 +36,13 @@ body {
 /* =========================================
    2. ТИПОГРАФИКА И ССЫЛКИ
    ========================================= */
-a { 
-  color: var(--cyan); 
+a {
+  color: var(--cyan);
   text-decoration: none;
   transition: color 0.2s ease, opacity 0.2s ease;
 }
-a:hover { 
-  color: var(--fg); 
+a:hover {
+  color: var(--fg);
 }
 
 a:focus-visible,
@@ -116,11 +115,10 @@ p {
   font-size: 15px;
   font-weight: 500;
 }
-.nav a:hover { 
-  color: var(--fg); 
+.nav a:hover {
+  color: var(--fg);
 }
 
-/* (Оставлено на будущее, если добавишь лого в шапку) */
 .logo-mini {
   width: 220px;
   max-width: 100%;
@@ -153,7 +151,6 @@ p {
   line-height: 1.6;
 }
 
-/* Симметричные кнопки в Hero */
 .hero .buttons {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -161,9 +158,9 @@ p {
   max-width: 520px;
   margin: 0 auto;
 }
-.hero .buttons .btn { 
-  width: 100%; 
-  max-width: none; 
+.hero .buttons .btn {
+  width: 100%;
+  max-width: none;
 }
 
 /* =========================================
@@ -208,7 +205,7 @@ p {
 /* =========================================
    7. СЕКЦИИ И КАРТОЧКИ
    ========================================= */
-.section { 
+.section {
   margin-top: 64px;
 }
 
@@ -235,13 +232,11 @@ p {
   transform: translateY(-2px);
 }
 
-/* Гениальный трюк: прижимает кнопку к низу карточки, если тексты разной длины */
 .card .btn {
   margin-top: auto;
   align-self: flex-start;
 }
 
-/* (Оставлено на будущее для иконок приложений) */
 .app-icon {
   width: 80px;
   height: 80px;
@@ -251,7 +246,7 @@ p {
 }
 
 /* =========================================
-   8. HULLHAVEN: ОБЛОЖКА И ГАЛЕРЕЯ
+   8. ГАЛЕРЕЯ
    ========================================= */
 .cover {
   width: 100%;
@@ -315,35 +310,23 @@ footer {
 }
 
 /* =========================================
-   10. АДАПТИВ (МОБИЛЬНЫЕ УСТРОЙСТВА)
+   10. АДАПТИВ
    ========================================= */
 @media (max-width: 700px) {
   .grid { grid-template-columns: minmax(0, 1fr); }
   .shots { grid-template-columns: minmax(0, 1fr); }
-  
-  .top, .nav { 
-    justify-content: center; 
+
+  .top, .nav {
+    justify-content: center;
     gap: 12px;
   }
-  
+
   .hero { padding: 24px 0; }
   .hero .buttons { grid-template-columns: minmax(0, 1fr); }
-  
+
   .card { padding: 20px; }
   .section { margin-top: 48px; }
   footer { margin-top: 48px; }
-}
-
-.hero .buttons {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
-  flex-wrap: nowrap;
-}
-.hero .buttons .btn {
-  padding: 10px 16px;
-  font-size: 14px;
-  white-space: nowrap;
 }
 
 .shot--vertical img {
@@ -352,16 +335,13 @@ footer {
   object-position: top;
 }
 
-/* =========================================
-   ИСПРАВЛЕННЫЙ БАННЕР HULLHAVEN
-   ========================================= */
 .card-banner {
   width: calc(100% + 56px);
   max-width: none;
   margin: -28px -28px 24px -28px;
-  aspect-ratio: 16 / 9; /* Изменено с 21/9 */
-  object-fit: contain; /* Изменено с cover — картинка не обрезается */
-  background: #0b0f14; /* Тёмный фон, если останутся пустые поля */
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #0b0f14;
   border-bottom: 1px solid var(--border);
   border-radius: 15px 15px 0 0;
 }
@@ -376,4 +356,259 @@ footer {
 
 @media (min-width: 900px) {
   .shots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* Галерея OnlySex — вертикальные скрины как на Hullhaven */
+body.onlysex .shots {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+body.onlysex .shot {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+/* Ключевое: вертикальный скрин не обрезается, а целиком влезает */
+body.onlysex .shot--vertical img,
+body.onlysex .shot img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  display: block;
+  border-radius: 0;
+  background: #12090f;
+}
+
+body.onlysex .shot figcaption {
+  padding: 14px 16px 16px;
+  text-align: left;
+  margin-top: auto;
+}
+
+body.onlysex .shot figcaption strong {
+  display: block;
+  font-size: 16px;
+  color: var(--fg);
+  margin-bottom: 4px;
+}
+
+body.onlysex .shot figcaption span {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  body.onlysex .shots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  body.onlysex .shots {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   ONLYSEX THEME (только для body.onlysex)
+   ========================================= */
+body.onlysex {
+  --bg: #12090f;
+  --fg: #ffffff;
+  --muted: #b9a7b0;
+  --surface: #21131b;
+  --accent: #ff3d7f;
+  --danger: #ff1744;
+  --border: rgba(255, 61, 127, 0.22);
+  background: var(--bg);
+  color: var(--fg);
+}
+
+body.onlysex .bg {
+  background: radial-gradient(
+    ellipse at 50% 0,
+    rgba(255, 61, 127, 0.12),
+    transparent 65%
+  );
+}
+
+body.onlysex .nav a:hover {
+  color: var(--accent);
+}
+
+body.onlysex a {
+  color: var(--accent);
+}
+
+body.onlysex a:focus-visible,
+body.onlysex button:focus-visible {
+  outline-color: var(--accent);
+}
+
+body.onlysex ::selection {
+  background: var(--accent);
+  color: var(--fg);
+}
+
+body.onlysex .hero {
+  max-width: 760px;
+  margin: auto;
+  padding: 16px 0 32px;
+}
+
+body.onlysex .hero .app-logo {
+  width: 128px;
+  height: 128px;
+  margin: 0 auto 20px;
+  border-radius: 28px;
+  box-shadow: 0 8px 24px rgba(255, 61, 127, 0.2);
+}
+
+body.onlysex .hero h1 {
+  margin-bottom: 12px;
+  font-size: clamp(40px, 6vw, 64px);
+}
+
+body.onlysex .hero .age-warning {
+  margin-bottom: 16px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+body.onlysex .hero .tagline {
+  color: var(--fg);
+  font-size: 22px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+body.onlysex .hero .sub {
+  max-width: 620px;
+  margin-bottom: 24px;
+}
+
+body.onlysex .btn {
+  border-color: var(--accent);
+  border-radius: 16px;
+  background: transparent;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+body.onlysex .btn:hover {
+  background: rgba(255, 61, 127, 0.10);
+  color: var(--fg);
+}
+
+body.onlysex .btn-primary {
+  background: var(--accent);
+  color: var(--fg);
+  border-color: var(--accent);
+}
+
+body.onlysex .btn-primary:hover {
+  background: #e82e6d;
+  border-color: #e82e6d;
+  color: var(--fg);
+}
+
+body.onlysex .card {
+  border-color: var(--border);
+  border-radius: 24px;
+  background: var(--surface);
+}
+
+body.onlysex .card h3 {
+  color: var(--accent);
+}
+
+body.onlysex footer {
+  border-color: var(--border);
+}
+
+@media (max-width: 700px) {
+  body.onlysex .hero {
+    padding-top: 8px;
+  }
+
+  body.onlysex .hero .tagline,
+  body.onlysex .hero .sub {
+    font-size: 17px;
+  }
+
+  body.onlysex .hero .buttons {
+    flex-direction: column;
+    align-items: stretch;
+    display: flex;
+  }
+
+  body.onlysex .hero .buttons .btn {
+    width: 100%;
+  }
+}
+
+/* Кнопка Google Play */
+.gp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 22px;
+  background: #0b0709;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 61, 127, 0.55);
+  border-radius: 14px;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(255, 61, 127, 0.22);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.gp-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 28px rgba(255, 61, 127, 0.36);
+  color: #ffffff;
+}
+
+.gp-btn-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.15;
+}
+
+.gp-btn-sub {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.gp-btn-title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.hero-banner {
+  width: 100%;
+  max-width: 720px;
+  margin: 28px auto 0;
+  border-radius: 22px;
+  border: 1px solid var(--border);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
+  display: block;
 }
