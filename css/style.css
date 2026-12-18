@@ -224,6 +224,7 @@ p {
   display: flex;
   flex-direction: column;
   transition: border-color 0.2s ease, transform 0.2s ease;
+  overflow: hidden;
   will-change: transform;
 }
 
@@ -336,11 +337,13 @@ footer {
 }
 
 .card-banner {
+  display: block;
   width: calc(100% + 56px);
   max-width: none;
   margin: -28px -28px 24px -28px;
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
   background: #0b0f14;
   border-bottom: 1px solid var(--border);
   border-radius: 15px 15px 0 0;
@@ -350,7 +353,6 @@ footer {
   .card-banner {
     width: calc(100% + 40px);
     margin: -20px -20px 20px -20px;
-    aspect-ratio: 16 / 9;
   }
 }
 
@@ -612,3 +614,123 @@ body.onlysex footer {
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
   display: block;
 }
+
+/* =========================================
+   11. СТРАНИЦА INVESTORS (только investors.html)
+   ========================================= */
+.inv-hero {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.inv-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #00d2ff;
+  background: rgba(0, 210, 255, 0.1);
+  border: 1px solid rgba(0, 210, 255, 0.25);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.inv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+.inv-grid.compact { margin-top: 20px; }
+
+.inv-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 24px;
+}
+.inv-card h3 {
+  margin-top: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+}
+.inv-card h3 i { color: #00d2ff; }
+.inv-card p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-bottom: 0;
+}
+
+.flagship-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+}
+/* ФИКЗ: было object-fit: cover + max-height — именно это резало логотип HULLHAVEN */
+.flagship-box img {
+  width: 100%;
+  display: block;
+  height: auto;
+  object-fit: contain;
+  background: var(--bg);
+}
+.flagship-content { padding: 28px; }
+.flagship-content h3 { margin-top: 0; font-size: 1.4rem; }
+.flagship-content p { color: rgba(255, 255, 255, 0.8); line-height: 1.6; }
+.flagship-box .inv-badge { margin-bottom: 10px; }
+
+.flagship-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.stat-item strong { display: block; font-size: 1.25rem; color: #fff; }
+.stat-item span { font-size: 0.85rem; color: rgba(255, 255, 255, 0.6); }
+
+.corp-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+.corp-table td {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.95rem;
+}
+.corp-table tr:last-child td { border-bottom: none; }
+.corp-table td:first-child { color: rgba(255, 255, 255, 0.6); width: 42%; }
+.corp-table td:last-child { color: #fff; font-weight: 500; text-align: right; }
+
+/* Футер investors — вынесен из инлайнов, глобальный footer НЕ тронут */
+.inv-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 40px;
+}
+.inv-footer .social-row { display: flex; gap: 20px; }
+.inv-footer .social-row a {
+  color: #fff;
+  font-size: 22px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+.inv-footer .social-row a:hover { opacity: 0.7; }
+.inv-footer .social-row a.x-link { display: flex; align-items: center; }
+.inv-footer p { margin: 0; font-size: 14px; color: #888; }
+.inv-footer .foot-links { display: flex; gap: 8px; font-size: 14px; }
+.inv-footer .foot-links a { color: #888; text-decoration: none; }
+.inv-footer .foot-links span { color: #888; }

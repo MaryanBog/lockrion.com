@@ -4,15 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CleanRec — Free Screen Recorder | Lockrion</title>
+  <title>CleanKit — Offline Android Utilities Hub | Lockrion</title>
   <meta name="description"
-    content="CleanRec is a free, ad-free screen recorder for Android and Desktop. No watermarks, no tracking, built-in trimmer.">
-  <link rel="canonical" href="https://lockrion.com/cleanrec/">
+    content="CleanKit v2.2.1: A 1.8 MB, 100% offline Android toolkit. Screen & voice recorder, zero-loss video trimmer, TTS dubbing, and EXIF cleaner. No ads, no tracking.">
+  <link rel="canonical" href="https://lockrion.com/cleankit/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://lockrion.com/cleanrec/">
-  <meta property="og:title" content="CleanRec — Free Screen Recorder | Lockrion">
-  <meta property="og:description" content="No ads. No watermarks. No tracking. Built-in video trimmer.">
-  <meta property="og:image" content="https://lockrion.com/cleanrec/icon.webp">
+  <meta property="og:url" content="https://lockrion.com/cleankit/">
+  <meta property="og:title" content="CleanKit — Offline Android Utilities Hub | Lockrion">
+  <meta property="og:description" content="1.8 MB offline toolkit: screen & voice recorder, TTS video dubbing, merger & EXIF cleaner. Zero ads, zero tracking.">
+  <meta property="og:image" content="https://lockrion.com/cleankit/icon.webp">
   <meta name="theme-color" content="#050a14">
   <link rel="icon" type="image/webp" href="icon.webp">
   <link rel="stylesheet" href="../css/style.css">
@@ -36,70 +36,90 @@
     <main>
       <!-- HERO -->
       <section class="hero">
-        <img src="icon.webp" alt="CleanRec app icon" class="app-logo" width="128" height="128"
+        <img src="icon.webp" alt="CleanKit app icon" class="app-logo" width="128" height="128"
           style="border-radius: 24px; display: block; margin: 0 auto 24px;">
-        <p class="age-warning">FREE · NO ADS · ANDROID & DESKTOP</p>
-        <h1>CleanRec</h1>
-        <p class="sub tagline">Record your screen.<br>No limits. No tracking.</p>
-        <p class="sub">A lightweight screen and audio recorder. Free, ad-free, watermark-free — and it never collects
-          your data. Available for Android and Desktop.</p>
+        <p class="age-warning">v2.2.1 · ~1.8 MB · 100% OFFLINE · NO ADS</p>
+        <h1>CleanKit</h1>
+        <p class="sub tagline">Six native Android utilities.<br>One clean table.</p>
+        <p class="sub">An ultra-lightweight, 100% offline hub of native Android utilities built with Kotlin Multiplatform
+          & Compose Multiplatform. Zero ads, zero subscriptions, no watermarks — and it never collects your data.</p>
         <div class="buttons">
-          <a class="btn btn-primary" href="#download">Download v1.0.0</a>
+          <a class="btn btn-primary" href="#download">Download v2.2.1</a>
           <a class="btn" href="#how">Discover the app</a>
         </div>
       </section>
 
       <!-- HOW IT WORKS -->
       <section class="section" id="how">
-        <h2>Your recording. Your rules.</h2>
+        <h2>Your tools. Your rules.</h2>
         <div class="grid">
           <article class="card">
-            <h3>One-tap capture</h3>
-            <p>A big Start/Stop button and a live timer. The 5-second countdown lets you switch to the app you want to
-              record.</p>
+            <h3>Screen Recorder (1080p)</h3>
+            <p>Capture with internal system audio (<code>AudioPlaybackCapture</code>), microphone, or both. 5-second countdown and built-in Zero-Loss Video Trimmer — no re-encoding.</p>
           </article>
           <article class="card">
-            <h3>Voice &amp; video</h3>
-            <p>Record microphone audio (AAC) and choose between 720p or 1080p with screen-proportional scaling.</p>
+            <h3>Smart Voice Recorder</h3>
+            <p>Screen-off background AAC (<code>.m4a</code>) recording with hardware <code>NoiseSuppressor</code> &amp; <code>AutomaticGainControl</code>, live waveform visualizer, and built-in player.</p>
           </article>
           <article class="card">
-            <h3>Lossless trimmer</h3>
-            <p>Trim videos instantly using native tools without re-encoding. Live preview and ±1s fine-tuning — on
-              Android and Desktop.</p>
+            <h3>Audio Extractor, Muter &amp; Dimmer</h3>
+            <p>Instant <code>.m4a</code> extraction, 1-tap removal of ambient audio (<code>Muted_…mp4</code>), or lowering video audio to 15% (<code>Quiet_…mp4</code>) — without video re-encoding.</p>
           </article>
           <article class="card">
-            <h3>Keep it clean</h3>
-            <p>100% offline. No registration, no analytics. Your recordings stay in <code>Movies/CleanRec</code> on
-              Android, or your chosen folder on Desktop.</p>
+            <h3>Hidden Android Settings</h3>
+            <p>One-tap shortcuts to Notification History, Network &amp; Radio Info (4G/5G &amp; dBm), Battery Optimization, App Usage Access, Device Status, and Developer Options.</p>
+          </article>
+          <article class="card">
+            <h3>Offline Voiceover (TTS)</h3>
+            <p>Auto-detects EN / RU / ZH. Tap "Fit Video" to match speech speed to your clip and dub it (<code>.mp4</code>) in 1 tap with zero video quality loss, or export standalone <code>.wav</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Cover, Video &amp; Photo Kit</h3>
+            <p>Frame-accurate cover grabber (<code>-1s / -0.1s / +0.1s / +1s</code>), Zero-Loss multi-clip merger (<code>Merged_…mp4</code>), horizontal mirror (<code>Mirrored_…mp4</code>), EXIF/GPS cleaner, and JPEG compressor.</p>
           </article>
         </div>
       </section>
 
-      <!-- APP PREVIEW (4 В РЯД) -->
+      <!-- APP PREVIEW -->
       <section class="section" id="preview">
         <h2>App Preview</h2>
         <p>A look at the interface:</p>
 
-        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-items: start;">
+        <div class="shots">
 
-          <figure class="shot shot--vertical" style="margin: 0;">
-            <img src="3.webp" alt="Recorder" loading="lazy">
-            <figcaption><strong>Recorder</strong></figcaption>
+          <figure class="shot shot--vertical">
+            <img src="01.webp" alt="CleanKit main hub with six native tools" loading="lazy">
+            <figcaption><strong>Hub</strong>Six native tools on one table.</figcaption>
           </figure>
 
-          <figure class="shot shot--vertical" style="margin: 0;">
-            <img src="4.webp" alt="Gallery" loading="lazy">
-            <figcaption><strong>Gallery</strong></figcaption>
+          <figure class="shot shot--vertical">
+            <img src="02.webp" alt="Screen recorder with system audio and 1080p quality" loading="lazy">
+            <figcaption><strong>Screen Recorder</strong>Internal audio + 720p/1080p.</figcaption>
           </figure>
 
-          <figure class="shot shot--vertical" style="margin: 0;">
-            <img src="1.webp" alt="Trimmer" loading="lazy">
-            <figcaption><strong>Trimmer</strong></figcaption>
+          <figure class="shot shot--vertical">
+            <img src="03.webp" alt="Voice recorder with hardware noise suppressor and gain control" loading="lazy">
+            <figcaption><strong>Voice Recorder</strong>Hardware DSP &amp; waveform.</figcaption>
           </figure>
 
-          <figure class="shot shot--vertical" style="margin: 0;">
-            <img src="2.webp" alt="Mini-guide" loading="lazy">
-            <figcaption><strong>Mini-guide</strong></figcaption>
+          <figure class="shot shot--vertical">
+            <img src="04.webp" alt="Audio extractor, muter and dimmer tools" loading="lazy">
+            <figcaption><strong>Audio Extractor</strong>Extract, mute or dim to 15%.</figcaption>
+          </figure>
+
+          <figure class="shot shot--vertical">
+            <img src="05.webp" alt="Cover grabber, video merger, mirror and photo EXIF cleaner" loading="lazy">
+            <figcaption><strong>Cover &amp; Photo Kit</strong>Cover, merge, mirror, EXIF.</figcaption>
+          </figure>
+
+          <figure class="shot shot--vertical">
+            <img src="06.webp" alt="Hidden Android settings shortcuts" loading="lazy">
+            <figcaption><strong>Hidden Settings</strong>Notification, radio &amp; battery.</figcaption>
+          </figure>
+
+          <figure class="shot shot--vertical">
+            <img src="07.webp" alt="Offline text-to-speech voiceover dubbing" loading="lazy">
+            <figcaption><strong>Offline Voiceover</strong>TTS dubbing, zero re-encode.</figcaption>
           </figure>
 
         </div>
@@ -107,20 +127,20 @@
 
       <!-- DOWNLOAD -->
       <section class="section" id="download">
-        <h2>Download CleanRec</h2>
-        <p>CleanRec v1.0.0 is available for Android. Desktop builds are coming soon.</p>
+        <h2>Download CleanKit</h2>
+        <p>CleanKit v2.2.1 is available for Android. Ultra-lightweight (~1.8 MB).</p>
         <div class="buttons" style="margin-top: 16px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
           <a class="btn btn-primary"
-            href="https://github.com/MaryanBog/CleanRec/releases/download/v1.0.0/androidApp-release.apk" target="_blank"
-            rel="noopener">Download APK (v1.0.0)</a>
+            href="https://github.com/MaryanBog/CleanKit/releases/download/v2.2.1/androidApp-release.apk" target="_blank"
+            rel="noopener">Download APK (v2.2.1)</a>
         </div>
       </section>
 
       <!-- SUPPORT -->
       <section class="section" id="support">
         <h2>Support &amp; feedback</h2>
-        <p>CleanRec v1.0.0 is out. Found a bug or have a feature request? We'd love to hear from you.</p>
-        <a href="mailto:support@lockrion.com?subject=CleanRec%20support">support@lockrion.com</a>
+        <p>CleanKit v2.2.1 is out. Found a bug or have a feature request? We'd love to hear from you.</p>
+        <a href="mailto:support@lockrion.com?subject=CleanKit%20support">support@lockrion.com</a>
       </section>
     </main>
 
@@ -146,7 +166,7 @@
           </svg>
         </a>
       </div>
-      <p style="margin: 0; font-size: 14px; color: #888;">© 2026 Lockrion. CleanRec is a free screen recorder.</p>
+      <p style="margin: 0; font-size: 14px; color: #888;">© 2026 Lockrion. CleanKit is a free, offline Android utilities hub.</p>
       <div style="display: flex; gap: 8px; font-size: 14px;">
         <a href="privacy.html" style="color: #888; text-decoration: none;">Privacy Policy</a>
         <span style="color: #888;">·</span>
