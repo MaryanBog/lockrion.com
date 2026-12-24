@@ -1,85 +1,92 @@
 # Lockrion — сайт студии
 
 ## Назначение
-
-Lockrion — независимая студия цифровых продуктов.
-Два направления: мобильные приложения и блокчейн-проекты.
-
+Lockrion — независимая студия цифровых продуктов (бренд Flexion Labs Inc., Delaware C-Corp).
+Три направления: десктопные игры, нативные мобильные утилиты, эксперименты.
 Слоган: Small studio. Bold ideas.
-Описание: We build mobile apps and explore blockchain technology.
+Описание: We build a desktop strategy game, mobile apps, and explore new ideas.
 
 ## Адреса
-
-- Сайт: https://lockrion.com
-- Почта: support@lockrion.com
-- GitHub: https://github.com/MaryanBog/lockrion.com
-- Рабочая папка: C:\Work\Lockrion\lockrion.com
-- Старый сайт: C:\Work\Flexian-Private\lockrion.com
-
+Сайт: https://lockrion.com
+Почта: support@lockrion.com
+GitHub: https://github.com/MaryanBog/lockrion.com
+Рабочая папка: C:\Work\Lockrion\lockrion.com
+Старый сайт: C:\Work\Flexian-Private\lockrion.com
 Старую папку сохраняем. Историю Git не переписываем.
 
 ## Оформление
-
-Тёмный фон, бирюзовые и фиолетовые акценты.
-Существующий центральный логотип, без маленького логотипа в шапке.
-Компактный CSS, адаптация к телефону и компьютеру.
+Тёмный фон (#0b0f14), бирюзовые (#00e5ff) и фиолетовые (#6c63ff) акценты.
+Центральный логотип Lockrion в hero-секции, без маленького логотипа в шапке.
+Компактный CSS (css/style.css), адаптация к телефону и компьютеру.
 Основной язык — английский.
 
-## Главная
-
-- Баннер с логотипом, слоганом и кнопками.
-- Apps: OnlySex — 18+, In testing; QuipClip — In development.
-- Blockchain: Lockrion Token и Lockrion Reserve.
-- About Lockrion.
-- Contact: support@lockrion.com.
-- Подвал.
-
-Статусы проектов и ссылки скачивания — только подтверждённые.
-
-## Техническая основа
-
-Статический HTML/CSS, публикация через GitHub Pages.
-JavaScript — по необходимости.
-Почтовые DNS-записи сохраняем.
-Аналитику и подключение кошельков пока не добавляем.
+## Главная страница (index.html)
+- Hero: логотип, слоган, кнопки «Explore the game» и «Our apps».
+- Секция Game: карточка Hullhaven с баннером banner.webp.
+- Секция Apps: сетка карточек OnlySex, Skirmish, CleanKit.
+- Секция About Lockrion.
+- Секция Contact: support@lockrion.com.
+- Подвал с соцсетями (YouTube, TikTok, Instagram, X).
 
 ## Страницы проектов
 
-- onlysex/index.html — описание OnlySex, статус тестирования и поддержка.
-- onlysex/privacy.html — политика конфиденциальности OnlySex.
-- blockchain/token.html — описание Lockrion Token.
-- blockchain/reserve.html — описание Lockrion Reserve.
+### Hullhaven (hullhaven/)
+Флагманская десктопная игра. Turn-based tactical sci-fi strategy, 24×24 hex-grid,
+8 фракций, 57 шаттлов, редактор карт 216×216. KMP + Compose Multiplatform.
+Статус: Pre-Beta, активная разработка.
 
-Блокчейн-страницы информационные, без подключения Railway,
-кошельков и работающего финансового сервиса.
+### CleanKit (cleankit/)
+Нативные Android-утилиты, v2.2.1, ~1.8 MB, 100% офлайн, без рекламы и трекинга.
+Шесть инструментов:
+- Screen Recorder (1080p, внутреннее аудио + микрофон, zero-loss trimmer).
+- Smart Voice Recorder (AAC .m4a, hardware Noise Suppressor & AGC, screen-off).
+- Audio Extractor, Muter & Dimmer (M4A/MP4 zero-loss, mute 0%, dim 15%).
+- Hidden Android Settings (Notification History, Radio Info 4G/5G dBm, Battery, Dev Options).
+- Offline Voiceover / TTS (EN/RU/ZH, Fit Video, .wav и .mp4 без перекодирования).
+- Cover, Video & Photo Kit (cover grabber, zero-loss merger, mirror, EXIF cleaner, JPEG compressor).
+Статус: Опубликовано, APK на GitHub Releases.
 
-## Оформление OnlySex
+### OnlySex (onlysex/)
+Приватная офлайн-игра для consenting adults (18+), 580+ challenges.
+Статус: In testing, публичного скачивания пока нет.
+Отдельные стили onlysex/style.css, цвета приложения:
+- Фон: #12090F, поверхности: #21131B, акцент: #FF3D7F.
+- Текст: #FFFFFF, вторичный текст: #B9A7B0.
 
-Отдельные стили в onlysex/style.css, подключённые после общего CSS.
+### Skirmish (skirmish/)
+6 карточных игр во вселенной Hullhaven (tactical battle, Blackjack, Poker, Durak, Bridge, Solitaire).
+Бесплатно на Android, без рекламы и IAP.
+Статус: Опубликовано.
 
-Цвета приложения:
-- Фон: #12090F.
-- Поверхности: #21131B.
-- Акцент: #FF3D7F.
-- Текст: #FFFFFF.
-- Вторичный текст: #B9A7B0.
+## Инвесторская страница (investors.html)
+Flexion Labs Inc. (Delaware C-Corp, File #10504612, основана 9 февраля 2026).
+Founder & CEO: Maryan Bogdanov.
+Authorized capital: 10,000,000 shares of Common Stock.
+Секции: Investment Highlights, Flagship Project & Ecosystem (Hullhaven + CleanKit + Skirmish),
+Corporate Information. Кнопка «Request Investor Deck» → mailto:support@lockrion.com.
 
-Иконки OnlySex находятся в onlysex/icon/.
-Для изображения на странице используем уменьшенную версию.
-Иконки студии сохраняем отдельно в icons/.
+## Политика конфиденциальности
+onlysex/privacy.html — политика конфиденциальности OnlySex.
+cleankit/privacy.html — политика конфиденциальности CleanKit.
+Сверять с кодом перед выпуском приложения.
+
+## Техническая основа
+- Статический HTML/CSS, публикация через GitHub Pages.
+- JavaScript — по необходимости (Google Analytics G-K4BTZM0NNK на главной).
+- Почтовые DNS-записи сохраняем.
+- Кошельки и финансовые сервисы не подключаем.
 
 ## Дальше
-
-1. Проверить скорость загрузки иконки OnlySex.
-2. Проверить мобильное отображение и ссылки всех страниц.
-3. Сверить политику конфиденциальности с кодом перед выпуском приложения.
-4. Добавить страницу QuipClip, когда будет готово описание.
-5. Добавлять ссылки скачивания после определения способа распространения.
+- Проверить скорость загрузки иконок и LCP (banner.webp предзагружается).
+- Проверить мобильное отображение и ссылки всех страниц.
+- Добавить страницу Hullhaven с полным описанием и скриншотами.
+- Добавить страницу Skirmish с описанием и ссылками.
+- Обновить статусы проектов после релизов.
+- Добавить ссылки скачивания после определения способов распространения.
 
 ## Статус
-
 Сайт опубликован через GitHub Pages на https://lockrion.com.
 Главная страница и оформление одобрены.
-Страницы OnlySex, Lockrion Token и Lockrion Reserve добавлены.
-Политика конфиденциальности OnlySex добавлена и связана со страницей приложения.
+Страницы Hullhaven, CleanKit, OnlySex, Skirmish, investors добавлены.
+Политики конфиденциальности OnlySex и CleanKit добавлены и связаны со страницами приложений.
 OnlySex находится в тестировании; публичного скачивания пока нет.
