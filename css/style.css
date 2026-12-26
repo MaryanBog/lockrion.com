@@ -734,3 +734,323 @@ body.onlysex footer {
 .inv-footer .foot-links { display: flex; gap: 8px; font-size: 14px; }
 .inv-footer .foot-links a { color: #888; text-decoration: none; }
 .inv-footer .foot-links span { color: #888; }
+
+/* =========================================
+   12. INVESTORS — FLEXION LABS INC.
+   ========================================= */
+
+body.investors-page {
+  background:
+    radial-gradient(
+      ellipse 52% 520px at 75% 180px,
+      #10303d,
+      transparent
+    ),
+    #080e17;
+}
+
+.investors-page > .bg {
+  display: none;
+}
+
+.investors-page > .wrap {
+  width: min(1120px, 91%);
+  padding-inline: 0;
+}
+
+/* ===== ОСНОВНОЕ СОДЕРЖИМОЕ ===== */
+
+.investors-main {
+  --a: #65edde;
+  --line: #253440;
+  --white: #f4f9ff;
+
+  color: #b5c5d5;
+  font: 16px/1.6 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.investors-main :is(h1, h2, h3, p, dl, dd, figure) {
+  margin: 0;
+}
+
+.investors-main :is(h1, h2, h3, strong) {
+  color: var(--white);
+  line-height: 1.13;
+  font-weight: 700;
+}
+
+.investors-main h1 {
+  font-size: clamp(32px, 4.2vw, 55px);
+  letter-spacing: -0.055em;
+  margin: 16px 0 20px;
+}
+
+.investors-main h2 {
+  font-size: clamp(28px, 3vw, 38px);
+  letter-spacing: -0.04em;
+  margin-bottom: 24px;
+}
+
+.investors-main h3 {
+  font-size: 20px;
+  margin: 10px 0 9px;
+}
+
+.investors-main p {
+  color: inherit;
+}
+
+.investors-main a {
+  color: var(--a);
+}
+
+.investors-main a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.investors-main small,
+.investors-eyebrow {
+  font: 650 12px/1.5 system-ui;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--a);
+}
+
+/* ===== СЕТКА ===== */
+
+.investors-hero,
+.investors-apps,
+.investors-plans,
+.investors-split {
+  display: grid;
+  align-items: center;
+}
+
+/* ===== HERO ===== */
+
+.investors-hero {
+  grid-template-columns: 1fr 1.16fr;
+  gap: 5%;
+  padding: clamp(44px, 6vw, 86px) 0;
+}
+
+.investors-hero p {
+  font-size: 18px;
+  max-width: 48ch;
+}
+
+/* ===== КНОПКИ ===== */
+
+.investors-actions,
+.investors-banner figcaption {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.investors-actions {
+  gap: 12px 24px;
+  margin-top: 28px;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.investors-main .investors-btn {
+  display: inline-block;
+  background: var(--a);
+  color: #07141b;
+  border-radius: 10px;
+  padding: 13px 20px;
+}
+
+.investors-main .investors-btn:hover {
+  background: #a2fff1;
+  text-decoration: none;
+}
+
+/* ===== HULLHAVEN BANNER ===== */
+
+.investors-banner {
+  background: #101d28;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #335361;
+  box-shadow: 0 20px 70px #0005;
+}
+
+.investors-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.investors-banner figcaption {
+  padding: 17px 20px;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.investors-live::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--a);
+  box-shadow: 0 0 12px #61efdc88;
+  border-radius: 50%;
+  margin-right: 9px;
+}
+
+/* ===== СЕКЦИИ ===== */
+
+.investors-section {
+  padding: 48px 0;
+  border-top: 1px solid var(--line);
+}
+
+/* ===== ANDROID PORTFOLIO ===== */
+
+.investors-apps {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.investors-main .investors-app {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+
+  border: 1px solid #284353;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    110deg,
+    #10303a,
+    #101924 65%
+  );
+
+  color: inherit;
+  height: 100%;
+}
+
+.investors-main .investors-app:hover {
+  border-color: var(--a);
+  text-decoration: none;
+}
+
+.investors-app img {
+  border-radius: 16px;
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+}
+
+.investors-app strong {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.investors-app::after {
+  content: "";
+  margin-left: auto;
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-top: 2px solid var(--a);
+  border-right: 2px solid var(--a);
+  transform: rotate(45deg);
+}
+
+/* ===== DEVELOPMENT PRIORITIES ===== */
+
+.investors-plans {
+  align-items: start;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px;
+}
+
+/* ===== COMPANY INFORMATION ===== */
+
+.investors-split {
+  grid-template-columns: 1fr 1.2fr;
+  align-items: start;
+  gap: 6%;
+}
+
+.investors-split p {
+  margin-bottom: 20px;
+}
+
+.investors-company div {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+}
+
+.investors-company dd {
+  color: var(--white);
+}
+
+/* ===== АДАПТИВ ===== */
+
+@media (max-width: 850px) {
+
+  .investors-hero,
+  .investors-split,
+  .investors-plans,
+  .investors-apps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .investors-hero p {
+    max-width: none;
+  }
+
+  .investors-hero {
+    gap: 32px;
+  }
+
+  .investors-plans {
+    gap: 28px;
+  }
+
+  .investors-section {
+    padding: 34px 0;
+  }
+
+  .investors-main .investors-app {
+    padding: 15px;
+    gap: 14px;
+    font-size: 15px;
+  }
+
+  .investors-app img {
+    width: 58px;
+    height: 58px;
+  }
+
+}
+
+@media (max-width: 420px) {
+
+  .investors-app::after {
+    display: none;
+  }
+
+  .investors-actions {
+    gap: 16px;
+  }
+
+  .investors-company {
+    font-size: 14px;
+  }
+
+}
