@@ -1,188 +1,104 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Investors | Flexion Labs Inc. · Lockrion</title>
-  <meta name="description" content="Invest in Flexion Labs Inc. — an independent digital product studio building Hullhaven, CleanKit, and cross-platform software with Kotlin Multiplatform.">
-  <link rel="canonical" href="https://lockrion.com/investors.html">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Lockrion">
-  <meta property="og:title" content="Investors | Flexion Labs Inc. · Lockrion">
-  <meta property="og:description" content="Learn about Flexion Labs Inc., our flagship strategy game Hullhaven, mobile product ecosystem, and investment opportunities.">
-  <meta property="og:url" content="https://lockrion.com/investors.html">
-  <meta property="og:image" content="https://lockrion.com/banner.webp">
-  <meta name="theme-color" content="#050a14">
-  <link rel="icon" href="icons/favicon.ico">
-  <link rel="stylesheet" href="css/style.css?v=3">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investor Relations | Flexion Labs Inc. · Lockrion</title>
+<meta name="description" content="Explore Hullhaven’s public beta, four Android apps and the development plans of Flexion Labs Inc. Contact the founder for investor information.">
+<link rel="canonical" href="https://lockrion.com/investors.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lockrion">
+<meta property="og:title" content="Investor Relations | Flexion Labs Inc.">
+<meta property="og:description" content="Play the Hullhaven beta, explore the Lockrion catalog and meet the studio behind the projects.">
+<meta property="og:url" content="https://lockrion.com/investors.html">
+<meta property="og:image" content="https://lockrion.com/banner.webp">
+<meta name="theme-color" content="#080e17">
+<link rel="icon" href="icons/favicon.ico">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--a:#65edde;--line:#253440;--white:#f4f9ff}
+body{margin:0;background:radial-gradient(ellipse 52% 520px at 75% 180px,#10303d,transparent),#080e17;color:#b5c5d5;font:16px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+.wrap{width:min(1120px,91%);margin:auto}
+a{color:var(--a);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}a:focus-visible{outline:3px solid white;outline-offset:3px}
+header,nav,footer,.actions,.links,.bottom{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
+header,.bottom{justify-content:space-between}header{padding:24px 0;border-bottom:1px solid var(--line);font-size:15px}
+.brand{font-size:19px;color:white;font-weight:850;letter-spacing:.14em}.brand:before{content:"";display:inline-block;width:13px;height:13px;border:2px solid var(--a);transform:rotate(45deg);margin-right:14px}
+nav a,.links a{color:#c6d6e5}
+h1,h2,h3,p,dl,dd,figure{margin:0}h1,h2,h3,strong{color:var(--white);line-height:1.13}
+h1{font-size:clamp(32px,4.2vw,55px);letter-spacing:-.055em;margin:16px 0 20px}
+h2{font-size:clamp(28px,3vw,38px);letter-spacing:-.04em;margin-bottom:24px}h3{font-size:20px;margin-bottom:9px}
+small,.eyebrow{font:650 12px/1.5 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--a)}
+.hero,.split,.apps,.plans{display:grid;gap:24px;align-items:center}
+.hero{grid-template-columns:1fr 1.16fr;gap:5%;padding:clamp(44px,6vw,86px) 0}
+.hero p{font-size:18px;max-width:48ch}
+.actions{margin-top:28px;font-size:15px;font-weight:650}
+.btn{display:inline-block;background:var(--a);color:#07141b;border-radius:10px;padding:13px 20px}.btn:hover{background:#a2fff1;text-decoration:none}
+figure{background:#101d28;border-radius:20px;overflow:hidden;border:1px solid #335361;box-shadow:0 20px 70px #0005}
+figure img{display:block;width:100%;height:auto}figcaption{padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;flex-wrap:wrap}
+.live:before{content:"";display:inline-block;width:8px;height:8px;background:var(--a);box-shadow:0 0 12px #61efdc88;border-radius:50%;margin-right:9px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.apps{grid-template-columns:repeat(2,1fr);gap:14px}
+.app{display:flex;align-items:center;gap:18px;padding:20px;border:1px solid #284353;border-radius:16px;background:linear-gradient(110deg,#10303a,#101924 65%);color:inherit;height:100%}
+.app:hover{border-color:var(--a);text-decoration:none}.app img{border-radius:16px;width:72px;height:72px}.app strong{display:block;font-size:20px;margin-bottom:5px}.app:after{content:"";margin-left:auto;width:8px;height:8px;flex-shrink:0;border-top:2px solid var(--a);border-right:2px solid var(--a);transform:rotate(45deg)}
+.plans{align-items:start;grid-template-columns:repeat(3,1fr);gap:34px}
+.plans h3{margin-top:10px}
+.split{grid-template-columns:1fr 1.2fr;align-items:start;gap:6%}
+.split p{margin-bottom:20px}dl div{display:grid;grid-template-columns:40% 1fr;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}dd{color:var(--white)}
+footer{border-top:1px solid var(--line);padding:28px 0 38px;font-size:14px}.bottom{width:100%}.bottom a{font-weight:650}
+@media(max-width:850px){.hero,.split,.plans,.apps{grid-template-columns:1fr;gap:20px}.hero p{max-width:none}.hero{gap:32px}.plans{gap:28px}section{padding:34px 0}nav{gap:16px}.app{padding:15px;gap:14px;font-size:15px}.app img{width:58px;height:58px}}
+@media(max-width:420px){header{gap:14px}nav{font-size:14px}.app:after{display:none}.actions{gap:16px}dl{font-size:14px}}
+</style>
 </head>
 <body>
-  <div class="bg" aria-hidden="true"></div>
-  <div class="wrap">
-    <header class="top">
-      <nav class="nav" aria-label="Main navigation">
-        <a href="./">← Lockrion</a>
-        <a href="#thesis">Why Invest</a>
-        <a href="#portfolio">Products</a>
-        <a href="#company">Entity</a>
-      </nav>
-    </header>
-
-    <main>
-      <!-- HERO -->
-      <section class="hero inv-hero" aria-labelledby="page-title">
-        <span class="inv-badge">FLEXION LABS INC. · DELAWARE C-CORP</span>
-        <h1 id="page-title">Backing Lean, High-Execution Software</h1>
-        <p class="sub">
-          Flexion Labs Inc. (operating under the Lockrion brand) builds cross-platform strategy games and ultra-lightweight native mobile utilities. We are raising early-stage capital to take our flagship PC strategy game <strong>Hullhaven</strong> into beta and scale our mobile product lineup.
-        </p>
-        <div class="buttons">
-          <a class="btn btn-primary" href="mailto:support@lockrion.com">Request Investor Deck</a>
-          <a class="btn" href="hullhaven/">Explore Hullhaven</a>
-        </div>
-      </section>
-
-      <!-- WHY INVEST -->
-      <section class="section" id="thesis" aria-labelledby="thesis-title">
-        <h2 id="thesis-title">Investment Highlights</h2>
-        <div class="inv-grid">
-          <article class="inv-card">
-            <h3><i class="fa-solid fa-bolt"></i> Proven Shipping Velocity</h3>
-            <p>
-              Lean solo-founder execution with working builds already shipped: multiple Android applications in Google Play testing alongside an active playable build of Hullhaven.
-            </p>
-          </article>
-
-          <article class="inv-card">
-            <h3><i class="fa-solid fa-layer-group"></i> Shared KMP Tech Stack</h3>
-            <p>
-              Built on Kotlin Multiplatform & Compose Multiplatform, enabling shared core logic across Desktop and Android with minimal overhead and low infrastructure costs.
-            </p>
-          </article>
-
-          <article class="inv-card">
-            <h3><i class="fa-solid fa-bullseye"></i> Clear Use of Funds</h3>
-            <p>
-              Capital goes directly toward finishing Hullhaven beta milestones, professional audio/art polish, Steam launch preparation, and user acquisition for high-retention mobile apps.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <!-- FLAGSHIP & PORTFOLIO -->
-      <section class="section" id="portfolio" aria-labelledby="hullhaven-title">
-        <h2 id="hullhaven-title">Flagship Project &amp; Ecosystem</h2>
-        <div class="flagship-box">
-          <img src="banner.webp" alt="Hullhaven, a science-fiction strategy game" loading="lazy">
-          <div class="flagship-content">
-            <span class="inv-badge">FLAGSHIP DESKTOP TITLE</span>
-            <h3>Hullhaven</h3>
-            <p>
-              A turn-based tactical sci-fi strategy combining 24×24 hex-grid squad combat with planetary logistics, railway networks, and macro-economy. Includes a built-in 216×216 map editor for community-created scenarios.
-            </p>
-            <div class="flagship-stats">
-              <div class="stat-item">
-                <strong>8 Factions</strong>
-                <span>Distinct tactical doctrines</span>
-              </div>
-              <div class="stat-item">
-                <strong>57 Shuttles</strong>
-                <span>48 modular combat programs</span>
-              </div>
-              <div class="stat-item">
-                <strong>216×216</strong>
-                <span>Built-in scenario editor</span>
-              </div>
-              <div class="stat-item">
-                <strong>Pre-Beta</strong>
-                <span>Active development</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="inv-grid compact">
-          <article class="inv-card">
-            <h3><i class="fa-solid fa-toolbox"></i> CleanKit (Android)</h3>
-            <p>
-              1.8 MB 100% offline creator toolkit: 1080p screen recorder, DSP voice recorder, auto-speed TTS video dubbing, lossless trimmer/merger, and EXIF cleaner.
-            </p>
-          </article>
-
-          <article class="inv-card">
-            <h3><i class="fa-solid fa-chess-knight"></i> Skirmish &amp; Mobile Titles</h3>
-            <p>
-              Companion tactical card battler set in the Hullhaven universe alongside standalone offline party and card apps built for zero-latency mobile play.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <!-- CORPORATE ENTITY -->
-      <section class="section" id="company" aria-labelledby="company-title">
-        <h2 id="company-title">Corporate Information</h2>
-        <div class="inv-card">
-          <table class="corp-table">
-            <tbody>
-              <tr>
-                <td>Legal Entity</td>
-                <td>Flexion Labs Inc.</td>
-              </tr>
-              <tr>
-                <td>Jurisdiction</td>
-                <td>State of Delaware, USA</td>
-              </tr>
-              <tr>
-                <td>Formation Date</td>
-                <td>February 9, 2026</td>
-              </tr>
-              <tr>
-                <td>Delaware File Number</td>
-                <td>10504612</td>
-              </tr>
-              <tr>
-                <td>Authorized Capital</td>
-                <td>10,000,000 Shares of Common Stock</td>
-              </tr>
-              <tr>
-                <td>Founder &amp; CEO</td>
-                <td>Maryan Bogdanov</td>
-              </tr>
-              <tr>
-                <td>Direct Contact</td>
-                <td><a href="mailto:support@lockrion.com">support@lockrion.com</a></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="inv-footer">
-      <div class="social-row">
-        <a href="https://www.youtube.com/@Lockrion" target="_blank" rel="noopener" aria-label="YouTube">
-          <i class="fa-brands fa-youtube"></i>
-        </a>
-        <a href="https://www.tiktok.com/@lockrion" target="_blank" rel="noopener" aria-label="TikTok">
-          <i class="fa-brands fa-tiktok"></i>
-        </a>
-        <a href="https://www.instagram.com/lockrion/" target="_blank" rel="noopener" aria-label="Instagram">
-          <i class="fa-brands fa-instagram"></i>
-        </a>
-        <a href="https://threads.com" target="_blank" rel="noopener" aria-label="Threads">
-          <i class="fa-brands fa-threads"></i>
-        </a>
-        <a href="https://x.com/Lockrion" target="_blank" rel="noopener" aria-label="X (Twitter)" class="x-link">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
-            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-          </svg>
-        </a>
-      </div>
-      <p>© 2026 Flexion Labs Inc. · Lockrion Studio.</p>
-    </footer>
-
-  </div>
+<div class="wrap">
+<header><a class="brand" href="/">LOCKRION</a>
+<nav aria-label="Investor navigation"><a href="#portfolio">Products</a><a href="#thesis">Roadmap</a><a href="#company">Company</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="hero">
+<div>
+<span class="eyebrow">Investor relations · Delaware, USA</span>
+<h1>Flexion Labs Inc.</h1>
+<p>Lockrion is our independent software studio. We build Hullhaven, a turn-based strategy game for Windows, and four Android apps for work and play.</p>
+<div class="actions"><a class="btn" href="mailto:support@lockrion.com?subject=Flexion%20Labs%20Investor%20Deck">Request investor deck</a><a href="#company">Company details</a></div>
+</div>
+<figure><a href="hullhaven/"><img src="banner.webp" width="2560" height="1440" alt="Explore Hullhaven, a tactical space strategy game" fetchpriority="high"></a>
+<figcaption><span class="live">Public beta · Windows</span><a href="https://lockrion.itch.io/hullhaven">Play on itch.io</a></figcaption></figure>
+</div>
+<section id="portfolio">
+<h2>Android portfolio</h2>
+<div class="apps">
+<a class="app" href="corekit/"><img src="corekit/icons/android-chrome-192x192.png" alt=""><span><strong>CoreKit</strong>Alarms, world clocks, a calculator and notes in one offline workspace.</span></a>
+<a class="app" href="cleankit/"><img src="cleankit/icon.webp" alt=""><span><strong>CleanKit</strong>Record your screen or voice, trim clips and extract audio on your device.</span></a>
+<a class="app" href="skirmish/skirmish.html"><img src="skirmish_icon.webp" alt=""><span><strong>Skirmish</strong>Six card games, including a tactical card battle, Bridge and Solitaire.</span></a>
+<a class="app" href="onlysex/"><img src="onlysex_icon.webp" alt=""><span><strong>OnlySex</strong>A private party game for adults to play offline on one device.</span></a>
+</div>
+</section>
+<section id="thesis">
+<h2>Development priorities</h2>
+<div class="plans">
+<article><small>01 / Gameplay</small><h3>Expand the beta</h3><p>The public build includes a tutorial, training battles and one playable map. Our next goal is to add scenarios that connect squad combat with supply routes and settlements.</p></article>
+<article><small>02 / Production</small><h3>Prepare for Steam</h3><p>We plan to improve Hullhaven’s artwork and sound, test new builds with players and prepare the game for distribution on Steam.</p></article>
+<article><small>03 / Mobile</small><h3>Grow the Android catalog</h3><p>We use Kotlin Multiplatform and Compose Multiplatform across projects. Sharing code lets us spend more time on device testing, usability and reaching new users.</p></article>
+</div>
+</section>
+<section class="split" id="company">
+<div id="contact"><h2>Company information</h2>
+<p>For the investor deck, product demos or partnership inquiries, contact founder Maryan Bogdanov.</p>
+<p><a href="mailto:support@lockrion.com?subject=Flexion%20Labs%20Investor%20Relations">support@lockrion.com</a></p>
+<p>This page provides company information only. We do not offer shares or accept investment payments through this site.</p></div>
+<dl>
+<div><dt>Legal entity</dt><dd>Flexion Labs Inc.</dd></div>
+<div><dt>Incorporated</dt><dd>February 9, 2026 · Delaware, USA</dd></div>
+<div><dt>Delaware file no.</dt><dd>10504612</dd></div>
+<div><dt>Authorized shares</dt><dd>10,000,000 common shares</dd></div>
+<div><dt>Founder &amp; CEO</dt><dd>Maryan Bogdanov</dd></div>
+</dl>
+</section>
+</main>
+<footer>
+<div class="links"><a href="https://www.youtube.com/@Lockrion">YouTube</a><a href="https://www.tiktok.com/@lockrion">TikTok</a><a href="https://www.instagram.com/lockrion/">Instagram</a><a href="https://www.threads.com/@lockrion">Threads</a><a href="https://x.com/Lockrion">X</a><a href="https://www.linkedin.com/in/maryan-bogdanov-26b627450/">LinkedIn</a></div>
+<div class="bottom"><span>© 2026 Flexion Labs Inc. · Lockrion</span><a href="privacy.html">Lockrion App Privacy Policy</a></div>
+</footer>
+</div>
 </body>
 </html>
