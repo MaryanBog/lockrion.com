@@ -40,6 +40,28 @@
     gtag('js', new Date());
     gtag('config', 'G-K4BTZM0NNK');
   </script>
+  <style>
+    .hero .buttons {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      max-width: 788px;
+      gap: 16px;
+      margin: 0 auto;
+      align-items: stretch;
+    }
+    .hero .buttons .btn {
+      box-sizing: border-box;
+      width: 100%;
+      min-width: 0;
+      padding-inline: 12px;
+    }
+    @media (max-width: 700px) {
+      .hero .buttons {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 360px;
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="bg"></div>
@@ -70,9 +92,9 @@
           and a map editor up to 216×216.
         </p>
         <div class="buttons">
-          <a href="mailto:support@lockrion.com" class="btn btn-primary">Request access</a>
-          <a href="https://lockrion.itch.io/hullhaven" target="_blank" rel="noopener" class="btn">View on itch.io</a>
-          <a href="#gallery" class="btn">View screenshots</a>
+          <a href="https://lockrion.itch.io/hullhaven#download:~:text=Hullhaven-1.0.6.exe" target="_blank" rel="noopener" class="btn btn-primary">Download</a>
+          <a href="https://drive.google.com/file/d/1Kn9c9P5t3Miz0-U-EtWwURYN0dF4TZrL/view?usp=sharing" target="_blank" rel="noopener" class="btn">Watch Gameplay</a>
+          <a href="#gallery" class="btn">View Screenshots</a>
         </div>
       </section>
 
