@@ -4,15 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CleanKit — Offline Android Utilities Hub | Lockrion</title>
-  <meta name="description"
-    content="CleanKit v2.2.1: A 1.8 MB, 100% offline Android toolkit. Screen & voice recorder, zero-loss video trimmer, TTS dubbing, and EXIF cleaner. No ads, no tracking.">
+  <title>CleanKit — Android Media Tools | Lockrion</title>
+  <meta name="description" content="CleanKit: six Android media tools for screen and voice recording, audio, video, photo editing and text-to-speech. Free on Google Play.">
   <link rel="canonical" href="https://lockrion.com/cleankit/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lockrion.com/cleankit/">
-  <meta property="og:title" content="CleanKit — Offline Android Utilities Hub | Lockrion">
-  <meta property="og:description" content="1.8 MB offline toolkit: screen & voice recorder, TTS video dubbing, merger & EXIF cleaner. Zero ads, zero tracking.">
-  <meta property="og:image" content="https://lockrion.com/cleankit/icon.webp">
+  <meta property="og:title" content="CleanKit — Android Media Tools | Lockrion">
+  <meta property="og:description" content="Six Android media tools in one app. Record, edit and convert media. Free on Google Play.">
+  <meta property="og:image" content="https://lockrion.com/cleankit/screens/banner.webp">
   <meta name="theme-color" content="#050a14">
   <link rel="icon" type="image/webp" href="icon.webp">
   <link rel="stylesheet" href="../css/style.css">
@@ -38,13 +37,12 @@
       <section class="hero">
         <img src="icon.webp" alt="CleanKit app icon" class="app-logo" width="128" height="128"
           style="border-radius: 24px; display: block; margin: 0 auto 24px;">
-        <p class="age-warning">v2.2.1 · ~1.8 MB · 100% OFFLINE · NO ADS</p>
+        <p class="age-warning">v3.0.3 · NO ADS</p>
         <h1>CleanKit</h1>
-        <p class="sub tagline">Six native Android utilities.<br>One clean table.</p>
-        <p class="sub">An ultra-lightweight, 100% offline hub of native Android utilities built with Kotlin Multiplatform
-          & Compose Multiplatform. Zero ads, zero subscriptions, no watermarks — and it never collects your data.</p>
+        <p class="sub tagline">Six Android media tools.<br>One clean workspace.</p>
+        <p class="sub">Record your screen and voice, edit audio, video and photos, and create voiceovers. No ads or subscriptions. Media editing runs locally; voice availability depends on your device.</p>
         <div class="buttons">
-          <a class="btn btn-primary" href="#download">Download v2.2.1</a>
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.lockrion.cleanrec">Get it on Google Play</a>
           <a class="btn" href="#how">Discover the app</a>
         </div>
       </section>
@@ -53,30 +51,12 @@
       <section class="section" id="how">
         <h2>Your tools. Your rules.</h2>
         <div class="grid">
-          <article class="card">
-            <h3>Screen Recorder (1080p)</h3>
-            <p>Capture with internal system audio (<code>AudioPlaybackCapture</code>), microphone, or both. 5-second countdown and built-in Zero-Loss Video Trimmer — no re-encoding.</p>
-          </article>
-          <article class="card">
-            <h3>Smart Voice Recorder</h3>
-            <p>Screen-off background AAC (<code>.m4a</code>) recording with hardware <code>NoiseSuppressor</code> &amp; <code>AutomaticGainControl</code>, live waveform visualizer, and built-in player.</p>
-          </article>
-          <article class="card">
-            <h3>Audio Extractor, Muter &amp; Dimmer</h3>
-            <p>Instant <code>.m4a</code> extraction, 1-tap removal of ambient audio (<code>Muted_…mp4</code>), or lowering video audio to 15% (<code>Quiet_…mp4</code>) — without video re-encoding.</p>
-          </article>
-          <article class="card">
-            <h3>Hidden Android Settings</h3>
-            <p>One-tap shortcuts to Notification History, Network &amp; Radio Info (4G/5G &amp; dBm), Battery Optimization, App Usage Access, Device Status, and Developer Options.</p>
-          </article>
-          <article class="card">
-            <h3>Offline Voiceover (TTS)</h3>
-            <p>Auto-detects EN / RU / ZH. Tap "Fit Video" to match speech speed to your clip and dub it (<code>.mp4</code>) in 1 tap with zero video quality loss, or export standalone <code>.wav</code>.</p>
-          </article>
-          <article class="card">
-            <h3>Cover, Video &amp; Photo Kit</h3>
-            <p>Frame-accurate cover grabber (<code>-1s / -0.1s / +0.1s / +1s</code>), Zero-Loss multi-clip merger (<code>Merged_…mp4</code>), horizontal mirror (<code>Mirrored_…mp4</code>), EXIF/GPS cleaner, and JPEG compressor.</p>
-          </article>
+          <article class="card"><h3>Screen Recorder</h3><p>Capture your screen in 720p or 1080p with microphone or supported system audio.</p></article>
+          <article class="card"><h3>Voice Recorder</h3><p>Record AAC audio with pause and resume, waveform and supported hardware audio processing.</p></article>
+          <article class="card"><h3>Audio Toolkit</h3><p>Extract audio from video, trim and join audio, adjust volume and convert to WAV.</p></article>
+          <article class="card"><h3>Offline Voiceover</h3><p>Convert English or Russian text to speech using available device voices, adjust speech speed and save audio or dub video.</p></article>
+          <article class="card"><h3>Video Toolkit</h3><p>Trim clips, adjust speed, rotate and mirror, manage audio, merge clips and extract frames.</p></article>
+          <article class="card"><h3>Photo Toolkit</h3><p>Clean metadata, compress, rotate, mirror, crop, resize and convert images.</p></article>
         </div>
       </section>
 
@@ -85,61 +65,58 @@
         <h2>App Preview</h2>
         <p>A look at the interface:</p>
 
+        <img src="screens/banner.webp" alt="CleanKit media tools banner" loading="lazy" style="width:100%;height:auto;border-radius:16px;margin-bottom:20px;">
         <div class="shots">
-
           <figure class="shot shot--vertical">
-            <img src="01.webp" alt="CleanKit main hub with six native tools" loading="lazy">
-            <figcaption><strong>Hub</strong>Six native tools on one table.</figcaption>
+            <img src="screens/01.webp" alt="CleanKit Hub" loading="lazy">
+            <figcaption><strong>Hub</strong>Six media tools.</figcaption>
           </figure>
-
           <figure class="shot shot--vertical">
-            <img src="02.webp" alt="Screen recorder with system audio and 1080p quality" loading="lazy">
-            <figcaption><strong>Screen Recorder</strong>Internal audio + 720p/1080p.</figcaption>
+            <img src="screens/02.webp" alt="CleanKit Settings" loading="lazy">
+            <figcaption><strong>Settings</strong>Choose language and visible modules.</figcaption>
           </figure>
-
           <figure class="shot shot--vertical">
-            <img src="03.webp" alt="Voice recorder with hardware noise suppressor and gain control" loading="lazy">
-            <figcaption><strong>Voice Recorder</strong>Hardware DSP &amp; waveform.</figcaption>
+            <img src="screens/03.webp" alt="CleanKit Screen Recorder" loading="lazy">
+            <figcaption><strong>Screen Recorder</strong>Microphone and system audio.</figcaption>
           </figure>
-
           <figure class="shot shot--vertical">
-            <img src="04.webp" alt="Audio extractor, muter and dimmer tools" loading="lazy">
-            <figcaption><strong>Audio Extractor</strong>Extract, mute or dim to 15%.</figcaption>
+            <img src="screens/04.webp" alt="CleanKit Voice Recorder" loading="lazy">
+            <figcaption><strong>Voice Recorder</strong>Waveform and audio processing.</figcaption>
           </figure>
-
           <figure class="shot shot--vertical">
-            <img src="05.webp" alt="Cover grabber, video merger, mirror and photo EXIF cleaner" loading="lazy">
-            <figcaption><strong>Cover &amp; Photo Kit</strong>Cover, merge, mirror, EXIF.</figcaption>
+            <img src="screens/05.webp" alt="CleanKit Audio Toolkit" loading="lazy">
+            <figcaption><strong>Audio Toolkit</strong>Extract, trim, join and convert audio.</figcaption>
           </figure>
-
           <figure class="shot shot--vertical">
-            <img src="06.webp" alt="Hidden Android settings shortcuts" loading="lazy">
-            <figcaption><strong>Hidden Settings</strong>Notification, radio &amp; battery.</figcaption>
+            <img src="screens/06.webp" alt="CleanKit Offline Voiceover" loading="lazy">
+            <figcaption><strong>Offline Voiceover</strong>Text-to-speech and speech speed.</figcaption>
           </figure>
-
           <figure class="shot shot--vertical">
-            <img src="07.webp" alt="Offline text-to-speech voiceover dubbing" loading="lazy">
-            <figcaption><strong>Offline Voiceover</strong>TTS dubbing, zero re-encode.</figcaption>
+            <img src="screens/07.webp" alt="CleanKit Photo Toolkit" loading="lazy">
+            <figcaption><strong>Photo Toolkit</strong>Edit, resize and convert photos.</figcaption>
           </figure>
-
+          <figure class="shot shot--vertical">
+            <img src="screens/08.webp" alt="CleanKit Video Toolkit" loading="lazy">
+            <figcaption><strong>Video Toolkit</strong>Trim, merge and edit video.</figcaption>
+          </figure>
         </div>
       </section>
 
       <!-- DOWNLOAD -->
       <section class="section" id="download">
         <h2>Download CleanKit</h2>
-        <p>CleanKit v2.2.1 is available for Android. Ultra-lightweight (~1.8 MB).</p>
+        <p>Download CleanKit for Android on Google Play.</p>
         <div class="buttons" style="margin-top: 16px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
           <a class="btn btn-primary"
-            href="https://github.com/MaryanBog/CleanKit/releases/download/v2.2.1/androidApp-release.apk" target="_blank"
-            rel="noopener">Download APK (v2.2.1)</a>
+            href="https://play.google.com/store/apps/details?id=com.lockrion.cleanrec" target="_blank"
+            rel="noopener">Get it on Google Play</a>
         </div>
       </section>
 
       <!-- SUPPORT -->
       <section class="section" id="support">
         <h2>Support &amp; feedback</h2>
-        <p>CleanKit v2.2.1 is out. Found a bug or have a feature request? We'd love to hear from you.</p>
+        <p>CleanKit is available on Google Play. Found a bug or have a feature request? We'd love to hear from you.</p>
         <a href="mailto:support@lockrion.com?subject=CleanKit%20support">support@lockrion.com</a>
       </section>
     </main>
@@ -166,7 +143,7 @@
           </svg>
         </a>
       </div>
-      <p style="margin: 0; font-size: 14px; color: #888;">© 2026 Lockrion. CleanKit is a free, offline Android utilities hub.</p>
+      <p style="margin: 0; font-size: 14px; color: #888;">© 2026 Lockrion. CleanKit is a free Android media toolkit.</p>
       <div style="display: flex; gap: 8px; font-size: 14px;">
         <a href="privacy.html" style="color: #888; text-decoration: none;">Privacy Policy</a>
         <span style="color: #888;">·</span>
