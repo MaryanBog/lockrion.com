@@ -1,5 +1,14 @@
 [
   {
+    "key": "skirmish-google-play",
+    "project": "skirmish",
+    "date": "2026-12-28",
+    "title_en": "Skirmish is now on Google Play",
+    "title_ru": "Skirmish уже в Google Play",
+    "body_en": "Play a round of Durak or Bridge, or unwind with Solitaire. Download Skirmish for Android on Google Play.\n\nhttps://play.google.com/store/apps/details?id=com.hullhaven.skirmish",
+    "body_ru": "Сыграй партию в «Дурака» или «Бридж» либо разложи пасьянс. Скачай Skirmish для Android в Google Play.\n\nhttps://play.google.com/store/apps/details?id=com.hullhaven.skirmish"
+  },
+  {
     "key": "clean-300",
     "project": "cleankit",
     "date": "2026-12-25",
