@@ -21,3 +21,10 @@ node_modules/
 dist/
 build/
 .cache/
+# Local screenshots and promotional images
+/cleankit/screens/
+/cleankit/banner.jpg
+/skirmish/screens/*.jpg
+/skirmish/screens/rus/*.jpg
+/skirmish/Skirmish-Promo-*.jpg
+/skirmish/craft-*.jpg
